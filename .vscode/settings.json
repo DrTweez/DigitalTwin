@@ -1,0 +1,14 @@
+{
+    "python.testing.pytestArgs":[
+        "TOOLS"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.defaultInterpreterPath": ".venv/bin/python.exe",
+    "python.testing.pytestEnabled": true,
+    "apc.electron": {
+    "opacity": 0.8,
+    "transparent": true,
+    "backgroundColor": "#00000000",
+    "vibrancy": "purple blaze"
+  }
+}
