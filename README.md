@@ -1,2 +1,2 @@
-# DigitalTiwn
+# DigitalTwin
 Vehicle Digital Twin
