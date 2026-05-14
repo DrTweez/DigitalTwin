@@ -1,6 +1,6 @@
 {
     "python.testing.pytestArgs":[
-        "TOOLS"
+        "utilities"
     ],
     "python.testing.unittestEnabled": false,
     "python.defaultInterpreterPath": ".venv/bin/python.exe",
@@ -10,5 +10,7 @@
     "transparent": true,
     "backgroundColor": "#00000000",
     "vibrancy": "purple blaze"
-  }
+  },
+  "python-envs.defaultEnvManager": "ms-python.python:poetry",
+  "python-envs.defaultPackageManager": "ms-python.python:poetry"
 }
